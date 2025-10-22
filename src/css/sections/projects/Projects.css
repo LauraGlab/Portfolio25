@@ -1,0 +1,125 @@
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  height: 100%;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 5.5rem var(--space-md); 
+}
+
+.projects-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  overflow-y: auto;
+}
+
+.project-card {
+  align-items: center;
+  width: 100%;
+}
+
+.project-image {
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+  height: auto;
+  transition: transform 0.3s ease-in-out;
+  width: 100%;
+}
+
+.project-image:hover {
+  transform: scale(1.05);
+}
+
+.projects__description{
+  margin-top: var(--space-sm);
+  text-align: center;
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  justify-content: center;
+  margin: var(--space-sm) 0 var(--space-md);
+}
+
+.skill{
+  font-size: var(--fs-sm);
+}
+
+.project-buttons{
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  text-align: center;
+}
+
+.button-group {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: space-between;
+  width: 100%;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (min-width: 768px) {
+  .project-card__wrapper{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
+  }
+
+  .projects-grid {
+    display: grid;
+    gap: var(--space-xl);
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projects__description{
+    text-align: left;
+  }
+
+  .tech-list {
+    justify-content: left;
+  }
+}
+
+@media (min-width: 1367px) {
+  .projects{
+    height: 100vh;
+    padding: 0;
+  }
+
+  .projects-grid {
+    display: grid;
+    gap: var(--space-xl);
+    grid-template-columns: repeat(4, 1fr);
+    padding: 5rem var(--space-md);
+  }
+
+  .project-card{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
+  }
+
+  .projects__description {
+    font-size: var(--fs-sm);
+  }
+
+  .tech-list {
+    margin-bottom: var(--space-sm);
+  }
+
+  .project-buttons{
+    flex-direction: column;
+  }
+}
